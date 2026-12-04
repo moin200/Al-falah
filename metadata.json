@@ -1,0 +1,6 @@
+{
+  "name": "Al-Falah Restaurant — Smart QR Ordering & Kitchen Suite",
+  "description": "Production-ready 10-table QR dining menu, Razorpay payment checkout, live kitchen order board, and restaurant analytics for Al-Falah Restaurant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
